@@ -13,39 +13,28 @@ const Header = () => {
             <BookOpen className="h-5 w-5 text-primary-foreground" />
           </div>
           <span className="text-lg font-semibold">
-            क़ुरआन अरबी <span className="text-accent">सीखें</span>
+            Quran Arabi <span className="text-accent">Seekhein</span>
           </span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-6">
-          <Link to="/" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-            होम
-          </Link>
-          <Link to="/alphabet" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-            वर्णमाला
-          </Link>
-          <Link to="/vocabulary" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-            शब्दावली
-          </Link>
-          <Link to="/lessons" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-            पाठ
-          </Link>
+          <Link to="/" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">Home</Link>
+          <Link to="/alphabet" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">Huroof</Link>
+          <Link to="/vocabulary" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">Alfaaz</Link>
+          <Link to="/lessons" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">Asbaaq</Link>
         </nav>
 
-        <button
-          className="md:hidden p-2"
-          onClick={() => setIsOpen(!isOpen)}
-        >
+        <button className="md:hidden p-2" onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
 
       {isOpen && (
         <nav className="md:hidden border-t bg-background p-4 space-y-3">
-          <Link to="/" className="block text-sm font-medium" onClick={() => setIsOpen(false)}>होम</Link>
-          <Link to="/alphabet" className="block text-sm font-medium" onClick={() => setIsOpen(false)}>वर्णमाला</Link>
-          <Link to="/vocabulary" className="block text-sm font-medium" onClick={() => setIsOpen(false)}>शब्दावली</Link>
-          <Link to="/lessons" className="block text-sm font-medium" onClick={() => setIsOpen(false)}>पाठ</Link>
+          <Link to="/" className="block text-sm font-medium" onClick={() => setIsOpen(false)}>Home</Link>
+          <Link to="/alphabet" className="block text-sm font-medium" onClick={() => setIsOpen(false)}>Huroof</Link>
+          <Link to="/vocabulary" className="block text-sm font-medium" onClick={() => setIsOpen(false)}>Alfaaz</Link>
+          <Link to="/lessons" className="block text-sm font-medium" onClick={() => setIsOpen(false)}>Asbaaq</Link>
         </nav>
       )}
     </header>

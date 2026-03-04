@@ -2,75 +2,75 @@ export interface ArabicLetter {
   letter: string;
   name: string;
   transliteration: string;
-  hindiName: string;
-  hindiSound: string;
+  urduName: string;
+  urduSound: string;
   position: "initial" | "medial" | "final" | "isolated";
   example: string;
   exampleMeaning: string;
 }
 
 export const arabicAlphabet: ArabicLetter[] = [
-  { letter: "ا", name: "Alif", transliteration: "a", hindiName: "अलिफ़", hindiSound: "अ", position: "isolated", example: "اللّٰه", exampleMeaning: "अल्लाह (ईश्वर)" },
-  { letter: "ب", name: "Ba", transliteration: "b", hindiName: "बा", hindiSound: "ब", position: "isolated", example: "بِسْمِ", exampleMeaning: "बिस्मि (नाम से)" },
-  { letter: "ت", name: "Ta", transliteration: "t", hindiName: "ता", hindiSound: "त", position: "isolated", example: "تَوْبَة", exampleMeaning: "तौबा (पश्चाताप)" },
-  { letter: "ث", name: "Tha", transliteration: "th", hindiName: "सा", hindiSound: "स (हल्का)", position: "isolated", example: "ثَوَاب", exampleMeaning: "सवाब (पुण्य)" },
-  { letter: "ج", name: "Jim", transliteration: "j", hindiName: "जीम", hindiSound: "ज", position: "isolated", example: "جَنَّة", exampleMeaning: "जन्नत (स्वर्ग)" },
-  { letter: "ح", name: "Ha", transliteration: "ḥ", hindiName: "हा", hindiSound: "ह (गहरा)", position: "isolated", example: "حَمْد", exampleMeaning: "हम्द (प्रशंसा)" },
-  { letter: "خ", name: "Kha", transliteration: "kh", hindiName: "ख़ा", hindiSound: "ख़", position: "isolated", example: "خَيْر", exampleMeaning: "ख़ैर (भलाई)" },
-  { letter: "د", name: "Dal", transliteration: "d", hindiName: "दाल", hindiSound: "द", position: "isolated", example: "دِين", exampleMeaning: "दीन (धर्म)" },
-  { letter: "ذ", name: "Dhal", transliteration: "dh", hindiName: "ज़ाल", hindiSound: "ज़ (हल्का)", position: "isolated", example: "ذِكْر", exampleMeaning: "ज़िक्र (स्मरण)" },
-  { letter: "ر", name: "Ra", transliteration: "r", hindiName: "रा", hindiSound: "र", position: "isolated", example: "رَحْمَة", exampleMeaning: "रहमत (दया)" },
-  { letter: "ز", name: "Zay", transliteration: "z", hindiName: "ज़ा", hindiSound: "ज़", position: "isolated", example: "زَكَاة", exampleMeaning: "ज़कात (दान)" },
-  { letter: "س", name: "Sin", transliteration: "s", hindiName: "सीन", hindiSound: "स", position: "isolated", example: "سَلَام", exampleMeaning: "सलाम (शांति)" },
-  { letter: "ش", name: "Shin", transliteration: "sh", hindiName: "शीन", hindiSound: "श", position: "isolated", example: "شُكْر", exampleMeaning: "शुक्र (धन्यवाद)" },
-  { letter: "ص", name: "Sad", transliteration: "ṣ", hindiName: "स्वाद", hindiSound: "स (भारी)", position: "isolated", example: "صَلَاة", exampleMeaning: "सलात (नमाज़)" },
-  { letter: "ض", name: "Dad", transliteration: "ḍ", hindiName: "दाद", hindiSound: "द (भारी)", position: "isolated", example: "ضَلَال", exampleMeaning: "ज़लाल (भटकाव)" },
-  { letter: "ط", name: "Taa", transliteration: "ṭ", hindiName: "तोए", hindiSound: "त (भारी)", position: "isolated", example: "طَهَارَة", exampleMeaning: "तहारत (पवित्रता)" },
-  { letter: "ظ", name: "Dhaa", transliteration: "ẓ", hindiName: "ज़ोए", hindiSound: "ज़ (भारी)", position: "isolated", example: "ظُلْم", exampleMeaning: "ज़ुल्म (अत्याचार)" },
-  { letter: "ع", name: "Ain", transliteration: "ʿ", hindiName: "ऐन", hindiSound: "अ (गहरा)", position: "isolated", example: "عِلْم", exampleMeaning: "इल्म (ज्ञान)" },
-  { letter: "غ", name: "Ghain", transliteration: "gh", hindiName: "ग़ैन", hindiSound: "ग़", position: "isolated", example: "غَفُور", exampleMeaning: "ग़फ़ूर (क्षमाशील)" },
-  { letter: "ف", name: "Fa", transliteration: "f", hindiName: "फ़ा", hindiSound: "फ़", position: "isolated", example: "فَجْر", exampleMeaning: "फ़ज्र (सुबह)" },
-  { letter: "ق", name: "Qaf", transliteration: "q", hindiName: "क़ाफ़", hindiSound: "क़", position: "isolated", example: "قُرْآن", exampleMeaning: "क़ुरआन" },
-  { letter: "ك", name: "Kaf", transliteration: "k", hindiName: "काफ़", hindiSound: "क", position: "isolated", example: "كِتَاب", exampleMeaning: "किताब (पुस्तक)" },
-  { letter: "ل", name: "Lam", transliteration: "l", hindiName: "लाम", hindiSound: "ल", position: "isolated", example: "لَيْل", exampleMeaning: "लैल (रात)" },
-  { letter: "م", name: "Mim", transliteration: "m", hindiName: "मीम", hindiSound: "म", position: "isolated", example: "مُسْلِم", exampleMeaning: "मुस्लिम" },
-  { letter: "ن", name: "Nun", transliteration: "n", hindiName: "नून", hindiSound: "न", position: "isolated", example: "نُور", exampleMeaning: "नूर (प्रकाश)" },
-  { letter: "ه", name: "Ha", transliteration: "h", hindiName: "हा", hindiSound: "ह", position: "isolated", example: "هُدَى", exampleMeaning: "हुदा (मार्गदर्शन)" },
-  { letter: "و", name: "Waw", transliteration: "w", hindiName: "वाव", hindiSound: "व", position: "isolated", example: "وَحْي", exampleMeaning: "वह्य (प्रकाशना)" },
-  { letter: "ي", name: "Ya", transliteration: "y", hindiName: "या", hindiSound: "य", position: "isolated", example: "يَوْم", exampleMeaning: "यौम (दिन)" },
+  { letter: "ا", name: "Alif", transliteration: "a", urduName: "Alif", urduSound: "A", position: "isolated", example: "اللّٰه", exampleMeaning: "Allah (Khuda)" },
+  { letter: "ب", name: "Ba", transliteration: "b", urduName: "Ba", urduSound: "B", position: "isolated", example: "بِسْمِ", exampleMeaning: "Bismi (Naam se)" },
+  { letter: "ت", name: "Ta", transliteration: "t", urduName: "Ta", urduSound: "T", position: "isolated", example: "تَوْبَة", exampleMeaning: "Tauba (Maafi)" },
+  { letter: "ث", name: "Tha", transliteration: "th", urduName: "Sa", urduSound: "S (halka)", position: "isolated", example: "ثَوَاب", exampleMeaning: "Sawaab (Naiki ka badla)" },
+  { letter: "ج", name: "Jim", transliteration: "j", urduName: "Jeem", urduSound: "J", position: "isolated", example: "جَنَّة", exampleMeaning: "Jannat (Behisht)" },
+  { letter: "ح", name: "Ha", transliteration: "ḥ", urduName: "Ha", urduSound: "H (gehra)", position: "isolated", example: "حَمْد", exampleMeaning: "Hamd (Tareef)" },
+  { letter: "خ", name: "Kha", transliteration: "kh", urduName: "Kha", urduSound: "Kh", position: "isolated", example: "خَيْر", exampleMeaning: "Khair (Bhalai)" },
+  { letter: "د", name: "Dal", transliteration: "d", urduName: "Daal", urduSound: "D", position: "isolated", example: "دِين", exampleMeaning: "Deen (Mazhab)" },
+  { letter: "ذ", name: "Dhal", transliteration: "dh", urduName: "Zaal", urduSound: "Z (halka)", position: "isolated", example: "ذِكْر", exampleMeaning: "Zikr (Yaad karna)" },
+  { letter: "ر", name: "Ra", transliteration: "r", urduName: "Ra", urduSound: "R", position: "isolated", example: "رَحْمَة", exampleMeaning: "Rehmat (Meherbani)" },
+  { letter: "ز", name: "Zay", transliteration: "z", urduName: "Za", urduSound: "Z", position: "isolated", example: "زَكَاة", exampleMeaning: "Zakaat (Sadqa)" },
+  { letter: "س", name: "Sin", transliteration: "s", urduName: "Seen", urduSound: "S", position: "isolated", example: "سَلَام", exampleMeaning: "Salaam (Amaan)" },
+  { letter: "ش", name: "Shin", transliteration: "sh", urduName: "Sheen", urduSound: "Sh", position: "isolated", example: "شُكْر", exampleMeaning: "Shukar (Ahsaan maanna)" },
+  { letter: "ص", name: "Sad", transliteration: "ṣ", urduName: "Suaad", urduSound: "S (bhari)", position: "isolated", example: "صَلَاة", exampleMeaning: "Salaat (Namaaz)" },
+  { letter: "ض", name: "Dad", transliteration: "ḍ", urduName: "Duaad", urduSound: "D (bhari)", position: "isolated", example: "ضَلَال", exampleMeaning: "Zalaal (Gumrahi)" },
+  { letter: "ط", name: "Taa", transliteration: "ṭ", urduName: "Toa", urduSound: "T (bhari)", position: "isolated", example: "طَهَارَة", exampleMeaning: "Taharat (Paaki)" },
+  { letter: "ظ", name: "Dhaa", transliteration: "ẓ", urduName: "Zoa", urduSound: "Z (bhari)", position: "isolated", example: "ظُلْم", exampleMeaning: "Zulm (Na-insaafi)" },
+  { letter: "ع", name: "Ain", transliteration: "ʿ", urduName: "Ain", urduSound: "A (gehra)", position: "isolated", example: "عِلْم", exampleMeaning: "Ilm (Jaanna)" },
+  { letter: "غ", name: "Ghain", transliteration: "gh", urduName: "Ghain", urduSound: "Gh", position: "isolated", example: "غَفُور", exampleMeaning: "Ghafoor (Maaf karne wala)" },
+  { letter: "ف", name: "Fa", transliteration: "f", urduName: "Fa", urduSound: "F", position: "isolated", example: "فَجْر", exampleMeaning: "Fajr (Subah)" },
+  { letter: "ق", name: "Qaf", transliteration: "q", urduName: "Qaaf", urduSound: "Q", position: "isolated", example: "قُرْآن", exampleMeaning: "Quran" },
+  { letter: "ك", name: "Kaf", transliteration: "k", urduName: "Kaaf", urduSound: "K", position: "isolated", example: "كِتَاب", exampleMeaning: "Kitaab (Book)" },
+  { letter: "ل", name: "Lam", transliteration: "l", urduName: "Laam", urduSound: "L", position: "isolated", example: "لَيْل", exampleMeaning: "Lail (Raat)" },
+  { letter: "م", name: "Mim", transliteration: "m", urduName: "Meem", urduSound: "M", position: "isolated", example: "مُسْلِم", exampleMeaning: "Muslim" },
+  { letter: "ن", name: "Nun", transliteration: "n", urduName: "Noon", urduSound: "N", position: "isolated", example: "نُور", exampleMeaning: "Noor (Roshni)" },
+  { letter: "ه", name: "Ha", transliteration: "h", urduName: "Ha", urduSound: "H", position: "isolated", example: "هُدَى", exampleMeaning: "Huda (Rahnumai)" },
+  { letter: "و", name: "Waw", transliteration: "w", urduName: "Waao", urduSound: "W", position: "isolated", example: "وَحْي", exampleMeaning: "Wahi (Ilhaam)" },
+  { letter: "ي", name: "Ya", transliteration: "y", urduName: "Ya", urduSound: "Y", position: "isolated", example: "يَوْم", exampleMeaning: "Yaum (Din)" },
 ];
 
 export interface QuranicWord {
   arabic: string;
   transliteration: string;
-  hindi: string;
+  meaning: string;
   category: string;
   frequency: string;
 }
 
 export const quranicVocabulary: QuranicWord[] = [
-  { arabic: "اللّٰه", transliteration: "Allah", hindi: "अल्लाह (ईश्वर)", category: "नाम", frequency: "2699" },
-  { arabic: "رَبّ", transliteration: "Rabb", hindi: "रब (पालनहार)", category: "नाम", frequency: "980" },
-  { arabic: "قَالَ", transliteration: "Qaala", hindi: "कहा", category: "क्रिया", frequency: "1722" },
-  { arabic: "كَانَ", transliteration: "Kaana", hindi: "था/हुआ", category: "क्रिया", frequency: "1390" },
-  { arabic: "عَلَى", transliteration: "Alaa", hindi: "पर/ऊपर", category: "हर्फ़", frequency: "1445" },
-  { arabic: "مِنْ", transliteration: "Min", hindi: "से/में से", category: "हर्फ़", frequency: "3226" },
-  { arabic: "فِي", transliteration: "Fee", hindi: "में", category: "हर्फ़", frequency: "1701" },
-  { arabic: "إِلَى", transliteration: "Ilaa", hindi: "की ओर/तक", category: "हर्फ़", frequency: "742" },
-  { arabic: "أَرْض", transliteration: "Ard", hindi: "ज़मीन (पृथ्वी)", category: "संज्ञा", frequency: "461" },
-  { arabic: "سَمَاء", transliteration: "Samaa", hindi: "आसमान", category: "संज्ञा", frequency: "310" },
-  { arabic: "يَوْم", transliteration: "Yawm", hindi: "दिन", category: "संज्ञा", frequency: "475" },
-  { arabic: "نَاس", transliteration: "Naas", hindi: "लोग (मनुष्य)", category: "संज्ञा", frequency: "241" },
-  { arabic: "عَلِمَ", transliteration: "Alima", hindi: "जाना (जानना)", category: "क्रिया", frequency: "382" },
-  { arabic: "آمَنَ", transliteration: "Aamana", hindi: "ईमान लाया (विश्वास किया)", category: "क्रिया", frequency: "537" },
-  { arabic: "كِتَاب", transliteration: "Kitaab", hindi: "किताब (पुस्तक)", category: "संज्ञा", frequency: "319" },
-  { arabic: "رَحْمَة", transliteration: "Rahma", hindi: "रहमत (दया)", category: "संज्ञा", frequency: "145" },
+  { arabic: "اللّٰه", transliteration: "Allah", meaning: "Allah (Khuda)", category: "Naam", frequency: "2699" },
+  { arabic: "رَبّ", transliteration: "Rabb", meaning: "Rabb (Paalanhaar)", category: "Naam", frequency: "980" },
+  { arabic: "قَالَ", transliteration: "Qaala", meaning: "Kaha", category: "Fael", frequency: "1722" },
+  { arabic: "كَانَ", transliteration: "Kaana", meaning: "Tha / Hua", category: "Fael", frequency: "1390" },
+  { arabic: "عَلَى", transliteration: "Alaa", meaning: "Par / Upar", category: "Harf", frequency: "1445" },
+  { arabic: "مِنْ", transliteration: "Min", meaning: "Se / Mein se", category: "Harf", frequency: "3226" },
+  { arabic: "فِي", transliteration: "Fee", meaning: "Mein", category: "Harf", frequency: "1701" },
+  { arabic: "إِلَى", transliteration: "Ilaa", meaning: "Ki taraf / Tak", category: "Harf", frequency: "742" },
+  { arabic: "أَرْض", transliteration: "Ard", meaning: "Zameen", category: "Ism", frequency: "461" },
+  { arabic: "سَمَاء", transliteration: "Samaa", meaning: "Aasmaan", category: "Ism", frequency: "310" },
+  { arabic: "يَوْم", transliteration: "Yawm", meaning: "Din", category: "Ism", frequency: "475" },
+  { arabic: "نَاس", transliteration: "Naas", meaning: "Log (Insaan)", category: "Ism", frequency: "241" },
+  { arabic: "عَلِمَ", transliteration: "Alima", meaning: "Jaana (Jaanna)", category: "Fael", frequency: "382" },
+  { arabic: "آمَنَ", transliteration: "Aamana", meaning: "Imaan laaya (Yaqeen kiya)", category: "Fael", frequency: "537" },
+  { arabic: "كِتَاب", transliteration: "Kitaab", meaning: "Kitaab (Book)", category: "Ism", frequency: "319" },
+  { arabic: "رَحْمَة", transliteration: "Rahma", meaning: "Rehmat (Meherbani)", category: "Ism", frequency: "145" },
 ];
 
 export interface Lesson {
   id: number;
   title: string;
-  hindiTitle: string;
+  urduTitle: string;
   description: string;
   icon: string;
   topics: string[];
@@ -78,10 +78,10 @@ export interface Lesson {
 }
 
 export const lessons: Lesson[] = [
-  { id: 1, title: "Arabic Alphabet", hindiTitle: "अरबी वर्णमाला", description: "अरबी के 28 अक्षर सीखें — उनकी आवाज़ और लिखावट", icon: "✍️", topics: ["अक्षर पहचान", "उच्चारण", "लिखावट"], level: "beginner" },
-  { id: 2, title: "Harakat (Vowels)", hindiTitle: "हरकात (स्वर चिह्न)", description: "फ़तहा, कसरा, ज़म्मा — अरबी स्वर चिह्न सीखें", icon: "🔤", topics: ["फ़तहा", "कसरा", "ज़म्मा", "सुकून"], level: "beginner" },
-  { id: 3, title: "Joining Letters", hindiTitle: "अक्षर जोड़ना", description: "अक्षरों को शब्दों में जोड़ना सीखें", icon: "🔗", topics: ["शुरू", "बीच", "आख़िर", "अलग"], level: "beginner" },
-  { id: 4, title: "Quranic Words", hindiTitle: "क़ुरआनी शब्द", description: "क़ुरआन में सबसे ज़्यादा आने वाले शब्द", icon: "📖", topics: ["नाम", "क्रिया", "हर्फ़"], level: "intermediate" },
-  { id: 5, title: "Surah Al-Fatiha", hindiTitle: "सूरह अल-फ़ातिहा", description: "क़ुरआन की पहली सूरह — शब्द दर शब्द अर्थ", icon: "🕌", topics: ["तर्जुमा", "तफ़सीर", "ग्रामर"], level: "intermediate" },
-  { id: 6, title: "Basic Grammar", hindiTitle: "बुनियादी व्याकरण", description: "अरबी व्याकरण की बुनियाद — इस्म, फ़ेल, हर्फ़", icon: "📝", topics: ["इस्म (संज्ञा)", "फ़ेल (क्रिया)", "हर्फ़ (अव्यय)"], level: "advanced" },
+  { id: 1, title: "Arabic Alphabet", urduTitle: "Arabi Huroof", description: "Arabi ke 28 huroof seekhein — unki awaaz aur likhaawat", icon: "✍️", topics: ["Huroof pehchaan", "Talaffuz", "Likhaawat"], level: "beginner" },
+  { id: 2, title: "Harakat (Vowels)", urduTitle: "Harakaat (Zabar Zer Pesh)", description: "Fatha, Kasra, Damma — Arabi ki harakaat seekhein", icon: "🔤", topics: ["Fatha", "Kasra", "Damma", "Sukoon"], level: "beginner" },
+  { id: 3, title: "Joining Letters", urduTitle: "Huroof Jodna", description: "Huroof ko alfaaz mein jodna seekhein", icon: "🔗", topics: ["Shuru", "Beech", "Aakhir", "Alag"], level: "beginner" },
+  { id: 4, title: "Quranic Words", urduTitle: "Qurani Alfaaz", description: "Quran mein sabse zyada aane wale alfaaz", icon: "📖", topics: ["Naam", "Fael", "Harf"], level: "intermediate" },
+  { id: 5, title: "Surah Al-Fatiha", urduTitle: "Surah Al-Fatiha", description: "Quran ki pehli Surah — lafz ba lafz tarjuma", icon: "🕌", topics: ["Tarjuma", "Tafseer", "Grammar"], level: "intermediate" },
+  { id: 6, title: "Basic Grammar", urduTitle: "Bunyaadi Grammar", description: "Arabi grammar ki bunyaad — Ism, Fael, Harf", icon: "📝", topics: ["Ism (Noun)", "Fael (Verb)", "Harf (Particle)"], level: "advanced" },
 ];
