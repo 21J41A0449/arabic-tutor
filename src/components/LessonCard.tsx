@@ -9,9 +9,9 @@ const levelColors = {
 };
 
 const levelLabels = {
-  beginner: "शुरुआती",
-  intermediate: "मध्यम",
-  advanced: "उन्नत",
+  beginner: "Ibtidai",
+  intermediate: "Darmiyani",
+  advanced: "Ala",
 };
 
 const LessonCard = ({ lesson }: { lesson: Lesson }) => {
@@ -30,21 +30,21 @@ const LessonCard = ({ lesson }: { lesson: Lesson }) => {
       </div>
 
       <h3 className="text-lg font-semibold text-foreground mb-1 group-hover:text-primary transition-colors">
-        {lesson.hindiTitle}
+        {lesson.urduTitle}
       </h3>
       <p className="text-xs text-muted-foreground mb-1 font-medium">{lesson.title}</p>
-      <p className="text-sm text-muted-foreground hindi-text mb-4">{lesson.description}</p>
+      <p className="text-sm text-muted-foreground mb-4">{lesson.description}</p>
 
       <div className="flex flex-wrap gap-1.5 mb-4">
         {lesson.topics.map((topic) => (
-          <span key={topic} className="rounded-md bg-muted px-2 py-0.5 text-[11px] text-muted-foreground hindi-text">
+          <span key={topic} className="rounded-md bg-muted px-2 py-0.5 text-[11px] text-muted-foreground">
             {topic}
           </span>
         ))}
       </div>
 
       <div className="flex items-center gap-1 text-sm font-medium text-primary group-hover:gap-2 transition-all">
-        शुरू करें <ArrowRight className="h-3.5 w-3.5" />
+        Shuru Karein <ArrowRight className="h-3.5 w-3.5" />
       </div>
     </Link>
   );

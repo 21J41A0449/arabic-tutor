@@ -22,9 +22,9 @@ const AlphabetCard = ({ letter, index }: AlphabetCardProps) => {
             {letter.letter}
           </div>
           <div className="text-sm font-semibold text-foreground">{letter.name}</div>
-          <div className="text-xs text-muted-foreground hindi-text">{letter.hindiName}</div>
+          <div className="text-xs text-muted-foreground">{letter.urduName}</div>
           <div className="mt-2 inline-block rounded-full bg-muted px-2 py-0.5 text-xs text-muted-foreground">
-            {letter.hindiSound}
+            {letter.urduSound}
           </div>
         </div>
 
@@ -34,11 +34,11 @@ const AlphabetCard = ({ letter, index }: AlphabetCardProps) => {
           style={{ backfaceVisibility: "hidden" }}
         >
           <div className="arabic-text text-3xl mb-2">{letter.example}</div>
-          <div className="text-sm font-medium hindi-text">{letter.exampleMeaning}</div>
+          <div className="text-sm font-medium">{letter.exampleMeaning}</div>
           <div className="mt-2 text-xs text-primary-foreground/70">
-            "{letter.transliteration}" — {letter.hindiSound}
+            "{letter.transliteration}" — {letter.urduSound}
           </div>
-          <div className="mt-3 text-[10px] text-primary-foreground/50">टैप करें वापस जाने के लिए</div>
+          <div className="mt-3 text-[10px] text-primary-foreground/50">Tap karein wapas jaane ke liye</div>
         </div>
       </div>
     </div>
