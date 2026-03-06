@@ -17,14 +17,14 @@ const Header = () => {
   const location = useLocation();
 
   return (
-    <header className="sticky top-0 z-50 border-b" style={{ background: "hsla(40,30%,95%,0.85)", backdropFilter: "blur(16px)", WebkitBackdropFilter: "blur(16px)" }}>
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#1e2336] text-white">
       <div className="container flex h-16 items-center justify-between">
         <Link to="/" className="flex items-center gap-2.5 group">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary shadow-md group-hover:shadow-lg transition-shadow duration-300">
-            <BookOpen className="h-4.5 w-4.5 text-primary-foreground" />
+          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 group-hover:bg-white/20 transition-colors">
+            <BookOpen className="h-4 w-4 text-white" />
           </div>
-          <span className="text-base font-bold leading-tight tracking-tight">
-            Quran Arabi <span className="text-primary">Seekhein</span>
+          <span className="text-lg font-bold tracking-tight">
+            Quran Arabi <span className="text-amber-400">Seekhein</span>
           </span>
         </Link>
 
@@ -37,8 +37,8 @@ const Header = () => {
                 to={item.to}
                 className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
                   isActive
-                    ? "bg-primary/10 text-primary"
-                    : "text-muted-foreground hover:text-foreground hover:bg-muted/50"
+                    ? "text-amber-400"
+                    : "text-white/70 hover:text-white hover:bg-white/5"
                 }`}
               >
                 {item.label}
@@ -56,7 +56,7 @@ const Header = () => {
       </div>
 
       {isOpen && (
-        <nav className="md:hidden border-t p-3 space-y-1 animate-fade-in" style={{ background: "hsla(40,30%,95%,0.97)", backdropFilter: "blur(16px)", WebkitBackdropFilter: "blur(16px)" }}>
+        <nav className="md:hidden border-t border-white/10 bg-[#1A233A] p-3 space-y-1 animate-fade-in">
           {navItems.map((item) => {
             const isActive = location.pathname === item.to;
             return (
@@ -64,7 +64,7 @@ const Header = () => {
                 key={item.to}
                 to={item.to}
                 className={`block px-4 py-2.5 rounded-lg text-sm font-medium transition-colors ${
-                  isActive ? "bg-primary/10 text-primary" : "hover:bg-muted/50"
+                  isActive ? "bg-white/10 text-amber-400" : "text-white/70 hover:text-white hover:bg-white/5"
                 }`}
                 onClick={() => setIsOpen(false)}
               >
