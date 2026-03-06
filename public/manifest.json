@@ -1,0 +1,27 @@
+{
+  "name": "Quran Arabi Seekhein",
+  "short_name": "Quran Arabi",
+  "description": "Learn Arabic through the Quran — Letters, Words, Sentences, and AI Tutor",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a2e44",
+  "background_color": "#f5f0e8",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "books"],
+  "lang": "en",
+  "dir": "ltr"
+}

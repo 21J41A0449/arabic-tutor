@@ -82,6 +82,6 @@ export const lessons: Lesson[] = [
   { id: 2, title: "Harakat (Vowels)", urduTitle: "Harakaat (Zabar Zer Pesh)", description: "Fatha, Kasra, Damma — Arabi ki harakaat seekhein", icon: "🔤", topics: ["Fatha", "Kasra", "Damma", "Sukoon"], level: "beginner" },
   { id: 3, title: "Joining Letters", urduTitle: "Huroof Jodna", description: "Huroof ko alfaaz mein jodna seekhein", icon: "🔗", topics: ["Shuru", "Beech", "Aakhir", "Alag"], level: "beginner" },
   { id: 4, title: "Quranic Words", urduTitle: "Qurani Alfaaz", description: "Quran mein sabse zyada aane wale alfaaz", icon: "📖", topics: ["Naam", "Fael", "Harf"], level: "intermediate" },
-  { id: 5, title: "Surah Al-Fatiha", urduTitle: "Surah Al-Fatiha", description: "Quran ki pehli Surah — lafz ba lafz tarjuma", icon: "🕌", topics: ["Tarjuma", "Tafseer", "Grammar"], level: "intermediate" },
-  { id: 6, title: "Basic Grammar", urduTitle: "Bunyaadi Grammar", description: "Arabi grammar ki bunyaad — Ism, Fael, Harf", icon: "📝", topics: ["Ism (Noun)", "Fael (Verb)", "Harf (Particle)"], level: "advanced" },
+  { id: 99, title: "Short Stories", urduTitle: "Choti Kahaniyaan", description: "Arabi samajhne ke liye aasaan kahaniyaan — har lafz ka matlab", icon: "📚", topics: ["Qissay", "Lafz ba Lafz", "Vocabulary"], level: "beginner" },
+  { id: 5, title: "Basic Grammar", urduTitle: "Bunyaadi Grammar", description: "Arabi grammar ki bunyaad — Ism, Fael, Harf", icon: "📝", topics: ["Ism (Noun)", "Fael (Verb)", "Harf (Particle)"], level: "advanced" },
 ];
