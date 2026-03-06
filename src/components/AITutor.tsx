@@ -34,7 +34,7 @@ export const AITutor = () => {
     };
 
     return (
-        <div className="flex flex-col h-[calc(100dvh-200px)] md:h-[600px] border rounded-xl overflow-hidden bg-card shadow-sm mt-6">
+        <div className="flex flex-col h-[calc(100dvh-200px)] md:h-[600px] border rounded-xl overflow-hidden bg-card text-foreground shadow-sm mt-6">
             {/* Header */}
             <div className="flex items-center justify-between p-4 border-b bg-muted/50">
                 <div className="flex items-center gap-2">
@@ -51,16 +51,16 @@ export const AITutor = () => {
             {/* Chat Area */}
             <div className="flex-1 overflow-y-auto p-4 space-y-4">
                 {messages.map((msg, idx) => (
-                    <div key={idx} className={`flex gap-3 \${msg.role === "user" ? "justify-end" : "justify-start"}`}>
+                    <div key={idx} className={`flex gap-3 ${msg.role === "user" ? "justify-end" : "justify-start"}`}>
                         {msg.role === "ai" && (
                             <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
                                 <Bot className="w-4 h-4 text-primary" />
                             </div>
                         )}
-                        <div className={`p-3 rounded-2xl max-w-[80%] whitespace-pre-wrap text-sm \${
+                        <div className={`p-3 rounded-2xl max-w-[80%] whitespace-pre-wrap text-sm ${
               msg.role === "user" 
                 ? "bg-primary text-primary-foreground rounded-tr-none" 
-                : "bg-muted rounded-tl-none border"
+                : "bg-muted text-foreground rounded-tl-none border"
             }`}>
                             {msg.content}
                         </div>
@@ -95,7 +95,7 @@ export const AITutor = () => {
                         onChange={(e) => setInput(e.target.value)}
                         placeholder={isKeyAvailable ? "Ask a question..." : "Enter API key first..."}
                         disabled={!isKeyAvailable || isLoading}
-                        className="flex-1 rounded-full border bg-muted/50 px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary disabled:opacity-50"
+                        className="flex-1 rounded-full border bg-muted/50 text-foreground px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary disabled:opacity-50"
                     />
                     <button
                         type="submit"
