@@ -7,6 +7,8 @@ const navItems = [
   { to: "/alphabet", label: "Huroof" },
   { to: "/vocabulary", label: "Alfaaz" },
   { to: "/lessons", label: "Asbaaq" },
+  { to: "/quran", label: "Quran" },
+  { to: "/ai-tutor", label: "AI Tutor" },
 ];
 
 const Header = () => {
@@ -14,7 +16,7 @@ const Header = () => {
   const location = useLocation();
 
   return (
-    <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b" style={{ background: "hsla(40,30%,95%,0.85)", backdropFilter: "blur(16px)", WebkitBackdropFilter: "blur(16px)" }}>
       <div className="container flex h-16 items-center justify-between">
         <Link to="/" className="flex items-center gap-2.5 group">
           <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary shadow-md group-hover:shadow-lg transition-shadow duration-300">
@@ -58,7 +60,7 @@ const Header = () => {
       </div>
 
       {isOpen && (
-        <nav className="md:hidden border-t bg-background/95 backdrop-blur-xl p-3 space-y-1 animate-fade-in">
+        <nav className="md:hidden border-t p-3 space-y-1 animate-fade-in" style={{ background: "hsla(40,30%,95%,0.97)", backdropFilter: "blur(16px)", WebkitBackdropFilter: "blur(16px)" }}>
           {navItems.map((item) => {
             const isActive = location.pathname === item.to;
             return (
