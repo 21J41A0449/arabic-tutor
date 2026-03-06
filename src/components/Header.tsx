@@ -4,11 +4,12 @@ import { Link, useLocation } from "react-router-dom";
 
 const navItems = [
   { to: "/", label: "Home" },
-  { to: "/alphabet", label: "Huroof" },
-  { to: "/vocabulary", label: "Alfaaz" },
-  { to: "/lessons", label: "Asbaaq" },
+  { to: "/alphabet", label: "Letters" },
+  { to: "/vocabulary", label: "Words" },
+  { to: "/sentences", label: "Sentences" },
   { to: "/quran", label: "Quran" },
   { to: "/ai-tutor", label: "AI Tutor" },
+  { to: "/lessons", label: "Course" },
 ];
 
 const Header = () => {
@@ -22,14 +23,9 @@ const Header = () => {
           <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary shadow-md group-hover:shadow-lg transition-shadow duration-300">
             <BookOpen className="h-4.5 w-4.5 text-primary-foreground" />
           </div>
-          <div className="flex flex-col">
-            <span className="text-base font-bold leading-tight tracking-tight">
-              Quran Arabi
-            </span>
-            <span className="text-[10px] font-medium text-muted-foreground leading-tight -mt-0.5">
-              Seekhein
-            </span>
-          </div>
+          <span className="text-base font-bold leading-tight tracking-tight">
+            Quran Arabi <span className="text-primary">Seekhein</span>
+          </span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-1">
